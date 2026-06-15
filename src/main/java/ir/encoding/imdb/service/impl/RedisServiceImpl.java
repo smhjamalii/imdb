@@ -1,5 +1,6 @@
 package ir.encoding.imdb.service.impl;
 
+import org.springframework.context.annotation.Profile;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Service;
 
@@ -7,6 +8,7 @@ import ir.encoding.imdb.service.RedisService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 
+@Profile("prod")
 @Service
 @Slf4j
 @RequiredArgsConstructor
